@@ -1,0 +1,10 @@
+{
+  "name": "med-scheduler",
+  "version": "1.0.0",
+  "description": "Advanced I/O function — manages dynamic daily crons for dose times",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "zcatalyst-sdk-node": "*"
+  }
+}

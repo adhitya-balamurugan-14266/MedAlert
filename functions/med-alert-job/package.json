@@ -1,0 +1,9 @@
+{
+  "name": "med-alert-job",
+  "version": "1.0.0",
+  "description": "Job function — runs on each dose-time cron to mark the dose as due in DataStore",
+  "main": "index.js",
+  "dependencies": {
+    "zcatalyst-sdk-node": "*"
+  }
+}

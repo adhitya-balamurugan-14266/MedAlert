@@ -1,0 +1,12 @@
+{
+  "client": {
+    "source": "client"
+  },
+  "functions": {
+    "base_dir": "functions",
+    "targets": [
+      "med-scheduler",
+      "med-alert-job"
+    ]
+  }
+}
